@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Yox</title>
+    <link rel="stylesheet" href="yox.css">
+    <link rel="icon" href="Imagenes/Moto.ico" type="image/x-icon">
+</head>
+<body id="cuerpoPagina">
+
+    <audio id="musicaFondo" src="Musica/Locos - León Larregui (320).mp3" loop autoplay></audio>
+
+    <div class="ramo-container" id="ramoContainer">
+        
+        <img src="Imagenes/Caja.png" alt="Caja Contenedora" class="caja-fondo">
+
+        <div class="bike-card bike-1" data-mensaje="Eres mi motor principal." onclick="voltearFlor(this)">
+            <div class="bike-inner">
+                <div class="bike-front">
+                    <img src="Imagenes/Moto1.png" alt="Bike 1">
+                </div>
+                <div class="bike-back">
+                    <p>¡Eres mi motor principal!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bike-card bike-2" data-mensaje="Cada kilómetro contigo vale oro." onclick="voltearFlor(this)">
+            <div class="bike-inner">
+                <div class="bike-front">
+                    <img src="Imagenes/Moto2.png" alt="Bike 2">
+                </div>
+                <div class="bike-back">
+                    <p>Cada kilómetro contigo vale oro.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bike-card bike-3" data-mensaje="Contigo, la vida es una aventura a toda velocidad." onclick="voltearFlor(this)">
+            <div class="bike-inner">
+                <div class="bike-front">
+                    <img src="Imagenes/Moto3.png" alt="Bike 3">
+                </div>
+                <div class="bike-back">
+                    <p>Contigo, la vida es una aventura a toda velocidad.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bike-card bike-4" data-mensaje="No hay destino más hermoso que estar a tu lado." onclick="voltearFlor(this)">
+            <div class="bike-inner">
+                <div class="bike-front">
+                    <img src="Imagenes/Moto4.png" alt="Bike 4">
+                </div>
+                <div class="bike-back">
+                    <p>No hay destino más hermoso que estar a tu lado.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bike-card bike-5" data-mensaje="Mi ruta favorita siempre será el camino hacia ti." onclick="voltearFlor(this)">
+            <div class="bike-inner">
+                <div class="bike-front">
+                    <img src="Imagenes/Moto5.png" alt="Bike 5">
+                </div>
+                <div class="bike-back">
+                    <p>Mi ruta favorita siempre será el camino hacia ti.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="flo.js"></script>
+</body>
+</html>

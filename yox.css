@@ -1,0 +1,90 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-image: url('Imagenes/Fondo.png'); 
+    background-size: cover;
+    background-position: center;
+    position: relative; 
+}
+
+.ramo-container {
+    position: relative;
+    perspective: 1000px; 
+    width: 600px; 
+    height: 500px; 
+}
+
+.caja-fondo {
+    position: absolute; 
+    width: 100%; 
+    height: auto;
+    bottom: 0; 
+    left: 0; 
+    z-index: 1; 
+}
+
+.bike-card {
+    width: 80px; 
+    height: 110px; 
+    position: absolute;
+    cursor: pointer;
+    transition: transform 0.6s, z-index 0s; 
+    z-index: 10; 
+}
+
+.bike-1 { top: 100px; left: 210px; z-index: 15; transform: rotate(5deg); }    
+.bike-2 { top: 160px; left: 180px; z-index: 12; transform: rotate(-18deg); }   
+.bike-3 { top: 120px; left: 320px; z-index: 18; transform: rotate(15deg); }   
+.bike-4 { top: 180px; left: 250px; z-index: 11; transform: rotate(-8deg); }  
+.bike-5 { top: 140px; left: 350px; z-index: 16; transform: rotate(25deg); }   
+
+.bike-inner {
+    position: relative; width: 100%; height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d; 
+}
+
+.bike-card.girada {
+    z-index: 100; 
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%) rotate(0deg) !important; 
+    width: 200px; 
+    height: 280px; 
+}
+
+.bike-card.girada .bike-inner {
+    transform: rotateY(180deg);
+}
+
+.bike-front, .bike-back {
+    position: absolute; width: 100%; height: 100%;
+    backface-visibility: hidden; 
+    border-radius: 10px;
+    display: flex; justify-content: center; align-items: center;
+    box-sizing: border-box; 
+}
+
+.bike-front img {
+    width: 100%; 
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 10px;
+}
+
+.bike-back {
+    background-color: #d3edff; 
+    color: #000000;
+    font-size: 1.2em; 
+    font-family: 'Arial', sans-serif;
+    border: 5px solid #0000f8; 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4); 
+    padding: 15px; 
+    transform: rotateY(180deg); 
+}
+
+.bike-back p {
+    margin: 0; text-align: center; max-width: 90%; 
+}
